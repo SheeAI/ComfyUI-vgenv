@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-vgenv"
+version = "0.1.0"
+description = "Quote or generate MiniMax H3 videos with the independent paid vgenv API."
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/SheeAI/ComfyUI-vgenv"
+Documentation = "https://vgenv.com/en/minimax-h3-api"
+
+[tool.comfy]
+PublisherId = "vgenv"
+DisplayName = "vgenv Video"
